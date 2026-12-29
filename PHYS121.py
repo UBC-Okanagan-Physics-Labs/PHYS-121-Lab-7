@@ -97,7 +97,8 @@ def Installer():
     import sys
     import subprocess
     cnt = 0
-    package_names = ['uncertainties', 'pdfkit', 'PyPDF2']
+    package_names = ['uncertainties']
+    #package_names = ['uncertainties', 'pdfkit', 'PyPDF2']
     for name in package_names:
         spec = importlib.util.find_spec(name)
         if spec is None:
